@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:43:13.299192Z",
+  "updated_at": "2026-12-14T02:22:49.860736Z",
   "markets": {
     "sa": {
       "label": "السوق السعودي",
@@ -8,7 +8,7 @@
       "sectors": [
         {
           "name": "التأمين",
-          "score": 79.3,
+          "score": 78.5,
           "stocks": [
             {
               "code": "8240",
@@ -72,27 +72,6 @@
               "ma20": 6.11,
               "ma50": 6.69,
               "trend": "هابط"
-            },
-            {
-              "code": "8190",
-              "name": "الاتحاد التعاوني للتأمين (المتحدة)",
-              "price": 3.38,
-              "change_pct": 0.0,
-              "rsi14": 50.0,
-              "volume_ratio": 1.0,
-              "accumulation_score": 100.0,
-              "classification": "تجميع نشط",
-              "support": 3.38,
-              "resistance": 3.38,
-              "week52_low": 2.82,
-              "week52_high": 4.0,
-              "stop_loss": 3.38,
-              "target1": 3.38,
-              "target2": 3.38,
-              "target3": 3.38,
-              "ma20": 3.38,
-              "ma50": 3.38,
-              "trend": "عرضي"
             },
             {
               "code": "8050",
@@ -240,6 +219,27 @@
               "ma20": 14.27,
               "ma50": 13.48,
               "trend": "صاعد"
+            },
+            {
+              "code": "8190",
+              "name": "الاتحاد التعاوني للتأمين (المتحدة)",
+              "price": 3.38,
+              "change_pct": 0.0,
+              "rsi14": 50.0,
+              "volume_ratio": 1.0,
+              "accumulation_score": 80.7,
+              "classification": "تجميع نشط",
+              "support": 3.38,
+              "resistance": 3.38,
+              "week52_low": 2.82,
+              "week52_high": 4.0,
+              "stop_loss": 3.38,
+              "target1": 3.38,
+              "target2": 3.38,
+              "target3": 3.38,
+              "ma20": 3.38,
+              "ma50": 3.38,
+              "trend": "عرضي"
             },
             {
               "code": "8180",
@@ -1472,7 +1472,7 @@
         },
         {
           "name": "الصناعة",
-          "score": 71.9,
+          "score": 72.0,
           "stocks": [
             {
               "code": "2150",
@@ -1622,6 +1622,27 @@
               "trend": "صاعد"
             },
             {
+              "code": "2210",
+              "name": "نماء للكيماويات",
+              "price": 18.74,
+              "change_pct": 0.0,
+              "rsi14": 50.0,
+              "volume_ratio": 1.0,
+              "accumulation_score": 82.2,
+              "classification": "تجميع نشط",
+              "support": 18.74,
+              "resistance": 18.74,
+              "week52_low": 18.74,
+              "week52_high": 24.89,
+              "stop_loss": 18.74,
+              "target1": 18.74,
+              "target2": 18.74,
+              "target3": 18.74,
+              "ma20": 18.74,
+              "ma50": 18.74,
+              "trend": "عرضي"
+            },
+            {
               "code": "2160",
               "name": "أميانتيت العربية السعودية",
               "price": 9.0,
@@ -1704,27 +1725,6 @@
               "ma20": 111.6,
               "ma50": 114.2,
               "trend": "هابط"
-            },
-            {
-              "code": "2210",
-              "name": "نماء للكيماويات",
-              "price": 18.74,
-              "change_pct": 0.0,
-              "rsi14": 50.0,
-              "volume_ratio": 1.0,
-              "accumulation_score": 79.5,
-              "classification": "تجميع نشط",
-              "support": 18.74,
-              "resistance": 18.74,
-              "week52_low": 18.74,
-              "week52_high": 24.89,
-              "stop_loss": 18.74,
-              "target1": 18.74,
-              "target2": 18.74,
-              "target3": 18.74,
-              "ma20": 18.74,
-              "ma50": 18.74,
-              "trend": "عرضي"
             },
             {
               "code": "2360",
