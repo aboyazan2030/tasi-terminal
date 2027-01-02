@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:56:44.645732Z",
+  "updated_at": "2027-01-02T02:04:47.426035Z",
   "markets": {
     "sa": {
       "label": "السوق السعودي",
@@ -659,7 +659,7 @@
               "change_pct": 0.0,
               "rsi14": 50.0,
               "volume_ratio": 1.0,
-              "accumulation_score": 80.2,
+              "accumulation_score": 80.0,
               "classification": "تجميع نشط",
               "support": 18.74,
               "resistance": 18.74,
